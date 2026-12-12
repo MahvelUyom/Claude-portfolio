@@ -227,7 +227,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
     ap.add_argument("--src-dir", default="/root/.claude/uploads/a2d4c728-bb41-5a08-b775-0277595401d9")
-    ap.add_argument("--cta", default="DM me “WEBSITE”")
+    ap.add_argument("--cta", default="Send me a DM")
     ap.add_argument("--name", default="Marvellous Uyom")
     ap.add_argument("--role", default="Web Designer")
     args = ap.parse_args()
