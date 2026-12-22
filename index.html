@@ -26,548 +26,230 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Radio+Canada+Big:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top">marvellousuyom</a>
+      <nav class="nav" aria-label="Primary">
         <a href="#work">Work</a>
-        <a href="#services">Services</a>
-        <a href="#testimonials">Testimonials</a>
+        <a href="#build">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-
-      <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="#contact">Let's talk</a>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
     </div>
-
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#testimonials">Testimonials</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero" id="top">
-      <div class="hero-paths" id="hero-paths" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <p class="hero-kicker reveal">Marvellous Uyom</p>
-        <h1 class="hero-title" id="hero-title">
-          Web Developer building
-          <span class="accent">landing pages</span>,
-          <span class="accent">AI chatbots</span>, and
-          <span class="accent">brand websites</span>.
-        </h1>
-        <p class="hero-sub reveal">
-          I design and build fast, professional websites for founders and businesses —
-          from portfolios and landing pages to AI-powered chatbots and full brand sites.
-        </p>
-        <div class="hero-cta reveal">
-          <a href="#work" class="btn btn-primary">View my work</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <h1>Websites that bring in customers. Built in days.</h1>
+        <p class="lead">I'm Marvellous, a web developer. I design and build landing pages, business websites, portfolios and AI chatbots for small businesses, founders and personal brands, anywhere in the world.</p>
+        <div class="actions">
+          <a class="btn is-ink" href="#work">See my work</a>
+          <a class="btn" href="mailto:marvellousuyom@gmail.com">Email me</a>
         </div>
       </div>
-    </section>
-
-    <!-- What's New -->
-    <section class="whats-new" id="whats-new">
-      <div class="container">
-        <p class="section-kicker reveal">What's new</p>
-        <h2 class="section-title reveal">Currently building</h2>
-
-        <div class="whats-new-grid">
-          <div class="whats-new-card reveal">
-            <h3 class="whats-new-title">An AI calling agent that works your phone 24/7.</h3>
-            <p class="whats-new-text">
-              My latest build: an AI voice agent that answers and makes calls for businesses around the clock —
-              handling bookings, FAQs, and follow-ups so no call goes unanswered, even after hours.
-            </p>
-            <button type="button" class="whats-new-link" id="demo-open" aria-haspopup="dialog">
-              View a short demo <span aria-hidden="true">→</span>
-            </button>
-          </div>
-
-          <div class="whats-new-card reveal">
-            <span class="whats-new-status whats-new-status--launched">Launched</span>
-            <h3 class="whats-new-title whats-new-title--brand">
-              <img src="assets/logos/allergenly.png" alt="" width="36" height="36" loading="lazy" />
-              Allergenly
-            </h3>
-            <p class="whats-new-text">
-              An allergen-tracking app for restaurants. Owners upload their menu, scan it against common allergens,
-              and print it as a QR code for tables. Each restaurant gets its own dashboard with analytics and a
-              compliance score.
-            </p>
-            <a class="btn btn-primary btn-sm" href="https://allergenly.vercel.app" target="_blank" rel="noopener noreferrer">
-              Visit Allergenly <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services -->
-    <section class="services" id="services">
-      <div class="container">
-        <p class="section-kicker reveal">What I do</p>
-        <h2 class="section-title reveal">Services</h2>
-
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <span class="service-index">01</span>
-            <h3>Landing Pages</h3>
-            <p>High-converting, fast-loading landing pages built to turn visitors into customers.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <span class="service-index">02</span>
-            <h3>AI Chatbots</h3>
-            <p>Custom AI chatbots that answer questions, capture leads, and support customers 24/7.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <span class="service-index">03</span>
-            <h3>Personal Portfolios</h3>
-            <p>Clean, professional portfolio sites that showcase your work and help you get hired.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <span class="service-index">04</span>
-            <h3>Business Websites</h3>
-            <p>Full websites for businesses that need a credible, modern online presence.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <span class="service-index">05</span>
-            <h3>Personal Brands</h3>
-            <p>Sites built around you — your story, your work, and your voice — done professionally.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Work / Projects -->
-    <section class="work" id="work">
-      <div class="container">
-        <p class="section-kicker reveal">Selected work</p>
-        <h2 class="section-title reveal">Projects</h2>
-
-        <div class="work-grid">
-          <article class="work-card has-mockups reveal">
-            <div class="work-mockups">
-              <img src="assets/mockups/dreamy-eyes-1.png" alt="Dreamy Eyes lash studio landing page on mobile" loading="lazy" width="790" height="1664">
-              <img src="assets/mockups/dreamy-eyes-2.webp" alt="Dreamy Eyes lash gallery screen on mobile" loading="lazy" width="790" height="1664">
-            </div>
-            <div class="work-card-head">
-              <h3>Dreamy Eyes</h3>
-              <span class="work-tag">Personal Brand</span>
-            </div>
-            <p>A personal brand website with a focused, on-brand design built to make a strong first impression.</p>
-            <a class="work-link" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/ember-demo/" title="Ember &amp; Olive homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Ember &amp; Olive</h3>
-              <span class="work-tag">Design Demo</span>
-            </div>
-            <p>A wood-fired Mediterranean restaurant site with a seasonal menu, shared-table booking and a wine list.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/ember-demo/" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/volt-demo/" title="Ironyard homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Ironyard</h3>
-              <span class="work-tag">Design Demo</span>
-            </div>
-            <p>A 24/7 strength and conditioning gym site with class timetable, coaching and a free first-week offer.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/volt-demo/" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-        </div>
-
-        <h3 class="work-subtitle reveal">Restaurant concepts</h3>
-        <p class="work-subnote reveal">Redesign concepts I made for UK restaurants to show what their site could be. These are not commissioned client work.</p>
-        <div class="work-grid">
-          <article class="work-card has-mockups reveal">
-            <div class="work-mockups">
-              <img src="assets/mockups/queen-of-sheba-2.webp" alt="Queen of Sheba Ethiopian restaurant homepage on mobile" loading="lazy" width="790" height="1664">
-              <img src="assets/mockups/queen-of-sheba-1.png" alt="Queen of Sheba Ethiopian restaurant menu screen on mobile" loading="lazy" width="790" height="1664">
-            </div>
-            <div class="work-card-head">
-              <h3>Queen of Sheba Restaurant</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>A concept restaurant website designed to showcase the menu and brand, and make it easy for guests to find and connect with the business online.</p>
-            <a class="work-link" href="https://queen-of-sheba-neon.vercel.app" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/buzzrocks" title="Buzzrocks homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Buzzrocks</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Caribbean takeaway in Hulme, Manchester, with a clear menu and quick ordering.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/buzzrocks" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/jennys-jerk" title="Jenny&#x27;s Jerk Chicken homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Jenny&#x27;s Jerk Chicken</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Jerk chicken spot in Leeds and Bradford, built around the menu and locations.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/jennys-jerk" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/jerk-junction" title="Jerk Junction homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Jerk Junction</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Caribbean takeaway in Chorlton, Manchester, with a bold menu-first design.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/jerk-junction" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/jerky-johns" title="Jerky John&#x27;s homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Jerky John&#x27;s</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Caribbean takeaway in Witton, Birmingham, with menu, hours and ordering.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/jerky-johns" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/just-jerk" title="Just Jerk homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Just Jerk</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Jerk food in Basildon with a simple, mobile-first menu and contact page.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/just-jerk" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/pull-up-bar-cafe" title="Pull Up Bar Cafe homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Pull Up Bar Cafe</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Cafe and bar in Ancoats, Manchester, with menu, events and bookings.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/pull-up-bar-cafe" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-          <article class="work-card reveal">
-            <div class="work-mockups">
-              <div class="work-frame"><iframe src="https://my-previews-six.vercel.app/rice-and-things" title="Rice &amp; Things homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
-            </div>
-            <div class="work-card-head">
-              <h3>Rice &amp; Things</h3>
-              <span class="work-tag">Concept</span>
-            </div>
-            <p>Caribbean restaurant on Cheltenham Road, Bristol, with menu and visit details.</p>
-            <a class="work-link" href="https://my-previews-six.vercel.app/rice-and-things" target="_blank" rel="noopener noreferrer">
-              Visit site <span aria-hidden="true">→</span>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="testimonials" id="testimonials">
-      <div class="container">
-        <div class="testimonials-head">
-          <span class="testimonials-badge reveal">Testimonials</span>
-          <h2 class="section-title testimonials-title reveal">What clients say</h2>
-          <p class="testimonials-sub reveal">
-            A few words from people I've built landing pages, chatbots, and websites for.
-          </p>
-        </div>
-
-        <div class="testimonials-columns" role="region" aria-label="Client testimonials">
-          <div class="testimonials-col">
-            <ul class="testimonials-track">
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>The landing page he built converted noticeably better than what we had before. Fast, clean, and exactly on brief.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #2563eb">AO</span>
-                    <div>
-                      <cite>Amara O.</cite>
-                      <span class="testimonial-role">Founder, Fashion Label</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>The chatbot handles most of our repeat customer questions now. Setup was quick and he explained every step clearly.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #1d4ed8">SA</span>
-                    <div>
-                      <cite>Segun A.</cite>
-                      <span class="testimonial-role">Operations Lead, Logistics Startup</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>My portfolio finally looks like the work I actually do. Clients bring it up before we even get on a call.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #334155">IR</span>
-                    <div>
-                      <cite>Ifeoma R.</cite>
-                      <span class="testimonial-role">Independent Consultant</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-            </ul>
-          </div>
-
-          <div class="testimonials-col testimonials-col-md">
-            <ul class="testimonials-track">
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>Our online menu used to confuse people. Now orders come in smoothly and the site loads fast even on weak connections.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #2563eb">TB</span>
-                    <div>
-                      <cite>Tunde B.</cite>
-                      <span class="testimonial-role">Restaurant Owner</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>He captured the calm, premium feel I wanted for my studio. Bookings picked up within the first two weeks.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #1d4ed8">NK</span>
-                    <div>
-                      <cite>Ngozi K.</cite>
-                      <span class="testimonial-role">Beauty Studio Owner</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>We needed a landing page for a product launch on a tight deadline. He delivered ahead of schedule with zero back-and-forth.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #334155">DM</span>
-                    <div>
-                      <cite>David M.</cite>
-                      <span class="testimonial-role">Marketing Manager</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-            </ul>
-          </div>
-
-          <div class="testimonials-col testimonials-col-lg">
-            <ul class="testimonials-track">
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>My personal brand site finally reflects the way I actually work with clients. Simple, professional, no clutter.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #2563eb">CE</span>
-                    <div>
-                      <cite>Chidinma E.</cite>
-                      <span class="testimonial-role">Business Coach</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>Straightforward process from start to finish. He kept things realistic about timelines and delivered exactly that.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #1d4ed8">EN</span>
-                    <div>
-                      <cite>Emeka N.</cite>
-                      <span class="testimonial-role">Café Owner</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-              <li class="testimonial-card">
-                <blockquote>
-                  <p>The chatbot on my site now handles the questions I used to answer manually in my DMs every day.</p>
-                  <footer>
-                    <span class="testimonial-avatar" style="background: #334155">GT</span>
-                    <div>
-                      <cite>Grace T.</cite>
-                      <span class="testimonial-role">Content Creator</span>
-                    </div>
-                  </footer>
-                </blockquote>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="about" id="about">
-      <div class="container about-inner">
-        <div class="about-text">
-          <p class="section-kicker reveal">About</p>
-          <h2 class="section-title reveal">A developer focused on clean, professional results.</h2>
-          <p class="reveal">
-            I'm Marvellous, a web developer who builds landing pages, AI chatbots, personal portfolios,
-            and websites for businesses and personal brands. My focus is on clean design, fast performance,
-            and sites that actually help the people who use them — whether that's converting visitors,
-            answering questions automatically, or presenting a brand professionally.
-          </p>
-        </div>
-
-        <div class="about-skills reveal">
-          <h3>Toolkit</h3>
-          <ul class="skills-list">
-            <li>HTML5 &amp; CSS3</li>
-            <li>JavaScript</li>
-            <li>React</li>
-            <li>Next.js</li>
-            <li>AI &amp; Chatbot Integration</li>
-            <li>Responsive Design</li>
-            <li>Performance Optimization</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="contact" id="contact">
-      <div class="container contact-inner">
-        <p class="section-kicker reveal">Get in touch</p>
-        <h2 class="section-title reveal">Let's build something.</h2>
-        <p class="contact-sub reveal">
-          Have a project in mind — a landing page, an AI chatbot, or a full website?
-          I'd like to hear about it.
-        </p>
-        <a class="btn btn-primary btn-lg reveal" href="mailto:marvellousuyom@gmail.com">
-          marvellousuyom@gmail.com
+      <aside class="hero-side">
+        <a class="hero-frame" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">
+          <img src="assets/mockups/dreamy-eyes-1.png" alt="Dreamy Eyes lash studio website on mobile" width="790" height="1664">
         </a>
+        <a class="hero-caption" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">See the Dreamy Eyes site</a>
+        <p class="small">A live client site for a lash studio in Port Harcourt</p>
+      </aside>
+    </section>
+
+    <div class="band">
+      <p class="wrap">Booking new projects now. Tell me what you need and I'll reply within 24 hours with a plan and a price.</p>
+    </div>
+
+    <section class="section wrap totals">
+      <h2 class="huge">7 new clients in 2 days</h2>
+      <div class="totals-grid">
+        <blockquote class="quote">
+          <p>&ldquo;I have gotten 7 clients in 2 days since Dreamy Eyes went live. <mark class="marked">You did a great job.</mark>&rdquo;</p>
+          <footer>Owner, Dreamy Eyes lash studio</footer>
+        </blockquote>
+        <div class="totals-side">
+          <p class="small-copy">A website should earn its keep. Every site I build is made to turn visitors into bookings, orders or calls.</p>
+          <a class="btn" href="#contact">Start a project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="work">
+      <h2>Selected work</h2>
+      <p class="intro">Tap a project to open the live site.</p>
+        <div class="scroller" data-scroller>
+          <ul class="track" id="work-track" aria-label="Selected work">
+          <li class="slide">
+            <a class="slide-link" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><img src="assets/mockups/dreamy-eyes-1.png" alt="Dreamy Eyes homepage on mobile" loading="lazy"></div>
+              <p class="slide-tag">Live client site</p>
+              <h3>Dreamy Eyes</h3>
+              <p class="slide-text">A lash studio in Port Harcourt. 7 new clients in its first 2 days.</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/ember-demo/" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/ember-demo/" title="Ember &amp; Olive homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Design demo</p>
+              <h3>Ember &amp; Olive</h3>
+              <p class="slide-text">Wood-fired Mediterranean restaurant: seasonal menu, bookings, wine list.</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/volt-demo/" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/volt-demo/" title="Ironyard homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Design demo</p>
+              <h3>Ironyard</h3>
+              <p class="slide-text">24/7 strength club: class timetable, coaching, free first week.</p>
+            </a>
+          </li>
+          </ul>
+          <button type="button" class="arrow is-back" data-dir="-1" aria-label="Previous" aria-controls="work-track">&larr;</button>
+          <button type="button" class="arrow" data-dir="1" aria-label="Next" aria-controls="work-track">&rarr;</button>
+        </div>
+    </section>
+
+    <section class="section wrap">
+      <h2>Restaurant concepts</h2>
+      <p class="intro">Redesigns I made for real restaurants to show what their website could be. These are concepts, not commissioned work.</p>
+        <div class="scroller" data-scroller>
+          <ul class="track" id="concept-track" aria-label="Restaurant concepts">
+          <li class="slide">
+            <a class="slide-link" href="https://queen-of-sheba-neon.vercel.app" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><img src="assets/mockups/queen-of-sheba-2.webp" alt="Queen of Sheba homepage on mobile" loading="lazy"></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Queen of Sheba</h3>
+              <p class="slide-text">Ethiopian restaurant, Oklahoma City</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/buzzrocks" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/buzzrocks" title="Buzzrocks homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Buzzrocks</h3>
+              <p class="slide-text">Caribbean takeaway, Hulme, Manchester</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/jennys-jerk" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jennys-jerk" title="Jenny's Jerk Chicken homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Jenny's Jerk Chicken</h3>
+              <p class="slide-text">Jerk chicken, Leeds and Bradford</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/jerk-junction" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jerk-junction" title="Jerk Junction homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Jerk Junction</h3>
+              <p class="slide-text">Caribbean takeaway, Chorlton, Manchester</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/jerky-johns" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jerky-johns" title="Jerky John's homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Jerky John's</h3>
+              <p class="slide-text">Caribbean takeaway, Witton, Birmingham</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/just-jerk" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/just-jerk" title="Just Jerk homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Just Jerk</h3>
+              <p class="slide-text">Jerk food, Basildon</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/pull-up-bar-cafe" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/pull-up-bar-cafe" title="Pull Up Bar Cafe homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Pull Up Bar Cafe</h3>
+              <p class="slide-text">Cafe and bar, Ancoats, Manchester</p>
+            </a>
+          </li>
+          <li class="slide">
+            <a class="slide-link" href="https://my-previews-six.vercel.app/rice-and-things" target="_blank" rel="noopener noreferrer">
+              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/rice-and-things" title="Rice &amp; Things homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <p class="slide-tag">Concept</p>
+              <h3>Rice &amp; Things</h3>
+              <p class="slide-text">Caribbean restaurant, Bristol</p>
+            </a>
+          </li>
+          </ul>
+          <button type="button" class="arrow is-back" data-dir="-1" aria-label="Previous" aria-controls="concept-track">&larr;</button>
+          <button type="button" class="arrow" data-dir="1" aria-label="Next" aria-controls="concept-track">&rarr;</button>
+        </div>
+    </section>
+
+    <section class="section wrap" id="now">
+      <h2>What I'm building</h2>
+      <div class="split">
+        <div class="split-now">
+          <h3>Now</h3>
+          <div class="entry">
+            <a class="entry-name" href="https://allergenly.vercel.app" target="_blank" rel="noopener noreferrer">Allergenly</a>
+            <p class="entry-role">Founder</p>
+            <p>An allergen app for restaurants. Upload a menu, scan it for the 14 major allergens, check each dish, and publish a QR menu for tables, with a dashboard and compliance score.</p>
+          </div>
+        </div>
+        <div class="split-next">
+          <h3>Also building</h3>
+          <div class="entry">
+            <button type="button" class="entry-name as-button" id="demo-open" aria-haspopup="dialog">AI calling agent</button>
+            <p class="entry-role">Voice AI for businesses</p>
+            <p>An AI agent that answers and makes calls around the clock: bookings, FAQs and follow-ups, so no call goes unanswered after hours. <button type="button" class="text-link" data-demo>Watch the demo</button></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="build">
+      <h2>What I build</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>Landing pages</h3><p>One focused page for a product, course, launch or offer, built to turn visitors into customers.</p></li>
+        <li><span class="num">2</span><h3>Business websites</h3><p>A credible, fast site for restaurants, studios and local businesses, with menus, bookings and contact.</p></li>
+        <li><span class="num">3</span><h3>Portfolios and personal brands</h3><p>A site built around you and your work, so clients trust you before the first call.</p></li>
+        <li><span class="num">4</span><h3>AI chatbots</h3><p>A chatbot that answers customer questions, captures leads and works 24/7.</p></li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="about">
+      <h2>I'm a builder first</h2>
+      <p class="about-lead">I build websites and web apps, and I ship fast. A first version of your site in 48 hours is normal.</p>
+      <p class="about-copy">I use AI every day, in a workflow tuned for speed without cutting corners on design or performance. I work with clients anywhere in the world. If you have a business that needs to look as good online as it is in person, email me and tell me about it.</p>
+      <div class="actions">
+        <a class="btn is-ink" href="mailto:marvellousuyom@gmail.com">marvellousuyom@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/marvellous-uyom-135011239/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/MahvelUyom" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <h3 class="toolkit-title">Toolkit</h3>
+      <ul class="toolkit">
+        <li>HTML and CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>AI and chatbot integration</li><li>Responsive design</li><li>Performance</li>
+      </ul>
+    </section>
+
+    <section class="note" id="contact">
+      <div class="wrap">
+        <h2>Have a project? Let's build it.</h2>
+        <p>A landing page, a website for your business, or an AI chatbot. Send a few lines about what you need.</p>
+        <a class="btn is-light" href="mailto:marvellousuyom@gmail.com">Email marvellousuyom@gmail.com</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <p class="footer-name">Marvellous Uyom</p>
-        <p class="footer-tagline">
-          Web developer building landing pages, AI chatbots, portfolios, and
-          websites for businesses and personal brands.
-        </p>
-        <ul class="footer-social">
-          <li>
-            <a href="mailto:marvellousuyom@gmail.com" aria-label="Email">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2 7.1 5.68a1 1 0 0 0 1 0L19.6 7H4.4Zm-.4 1.66V18h18V8.66l-7.58 6.06a3 3 0 0 1-3.84 0L4 8.66Z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/MahvelUyom" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/marvellous-uyom-135011239/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.instagram.com/mahvel_jnr/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.25 1.22.6 1.77 1.15.5.5.85 1.02 1.15 1.77.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.77c-.5.5-1.02.85-1.77 1.15-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.25-.66.6-1.22 1.15-1.77.5-.5 1.02-.85 1.77-1.15.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2Zm0 1.8c-2.67 0-2.99.01-4.04.06-.9.04-1.4.19-1.72.32-.43.17-.75.36-1.07.68-.32.32-.51.64-.68 1.07-.13.32-.28.82-.32 1.72C4.11 9.01 4.1 9.33 4.1 12s.01 2.99.06 4.04c.04.9.19 1.4.32 1.72.17.43.36.75.68 1.07.32.32.64.51 1.07.68.32.13.82.28 1.72.32 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.9-.04 1.4-.19 1.72-.32.43-.17.75-.36 1.07-.68.32-.32.51-.64.68-1.07.13-.32.28-.82.32-1.72.05-1.05.06-1.37.06-4.04s-.01-2.99-.06-4.04c-.04-.9-.19-1.4-.32-1.72a2.9 2.9 0 0 0-.68-1.07 2.9 2.9 0 0 0-1.07-.68c-.32-.13-.82-.28-1.72-.32C14.99 3.81 14.67 3.8 12 3.8Zm0 3.07a5.13 5.13 0 1 1 0 10.26 5.13 5.13 0 0 1 0-10.26Zm0 1.8a3.33 3.33 0 1 0 0 6.66 3.33 3.33 0 0 0 0-6.66Zm5.34-1.98a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"/></svg>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="footer-columns">
-        <div class="footer-col">
-          <h3>Navigate</h3>
-          <ul>
-            <li><a href="#top">Home</a></li>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3>Services</h3>
-          <ul>
-            <li>Landing Pages</li>
-            <li>AI Chatbots</li>
-            <li>Business Websites</li>
-            <li>Personal Brands</li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3>Get in touch</h3>
-          <ul>
-            <li><a href="mailto:marvellousuyom@gmail.com">marvellousuyom@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>© <span id="year"></span> Marvellous Uyom. All rights reserved.</p>
-    </div>
+  <footer class="foot wrap">
+    <p>&copy; <span id="year"></span> Marvellous Uyom</p>
+    <p><a href="https://github.com/MahvelUyom" target="_blank" rel="noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/marvellous-uyom-135011239/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
   </footer>
 
   <div class="video-modal" id="demo-modal" role="dialog" aria-modal="true" aria-label="AI calling agent demo" hidden>
@@ -576,8 +258,7 @@
       <button type="button" class="video-modal-close" id="demo-close" aria-label="Close demo">&times;</button>
       <video id="demo-video" controls playsinline preload="none">
         <source src="assets/videos/ai-calling-demo.mp4" type="video/mp4" />
-        Your browser doesn't support embedded video.
-        <a href="assets/videos/ai-calling-demo.mp4">Download the demo video</a> instead.
+        <a href="assets/videos/ai-calling-demo.mp4">Download the demo video</a>
       </video>
     </div>
   </div>
