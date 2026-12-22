@@ -20,9 +20,18 @@
   <meta name="twitter:description" content="Web developer building landing pages, AI chatbots, portfolios, and business websites." />
   <meta name="twitter:image" content="https://marvellousuyom.vercel.app/assets/og-image.png" />
 
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
-  <link rel="icon" href="assets/icon-512.png" sizes="512x512" type="image/png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,6 +49,10 @@
         <a href="#build">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -55,11 +68,11 @@
         </div>
       </div>
       <aside class="hero-side">
-        <a class="hero-frame" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">
-          <img src="assets/mockups/dreamy-eyes-1.png" alt="Dreamy Eyes lash studio website on mobile" width="790" height="1664">
+        <a class="browser hero-browser" href="https://my-previews-six.vercel.app/ember-demo/" target="_blank" rel="noopener noreferrer" aria-label="Open the Ember &amp; Olive demo">
+          <span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Ember &amp; Olive</span></span>
+          <span class="browser-view"><iframe src="https://my-previews-six.vercel.app/ember-demo/" title="Ember &amp; Olive homepage preview" loading="eager" tabindex="-1" aria-hidden="true"></iframe></span>
         </a>
-        <a class="hero-caption" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">See the Dreamy Eyes site</a>
-        <p class="small">A live client site for a lash studio in Port Harcourt</p>
+        <p class="small">Ember &amp; Olive, a restaurant design demo</p>
       </aside>
     </section>
 
@@ -67,19 +80,6 @@
       <p class="wrap">Booking new projects now. Tell me what you need and I'll reply within 24 hours with a plan and a price.</p>
     </div>
 
-    <section class="section wrap totals">
-      <h2 class="huge">7 new clients in 2 days</h2>
-      <div class="totals-grid">
-        <blockquote class="quote">
-          <p>&ldquo;I have gotten 7 clients in 2 days since Dreamy Eyes went live. <mark class="marked">You did a great job.</mark>&rdquo;</p>
-          <footer>Owner, Dreamy Eyes lash studio</footer>
-        </blockquote>
-        <div class="totals-side">
-          <p class="small-copy">A website should earn its keep. Every site I build is made to turn visitors into bookings, orders or calls.</p>
-          <a class="btn" href="#contact">Start a project</a>
-        </div>
-      </div>
-    </section>
 
     <section class="section wrap" id="work">
       <h2>Selected work</h2>
@@ -88,15 +88,15 @@
           <ul class="track" id="work-track" aria-label="Selected work">
           <li class="slide">
             <a class="slide-link" href="https://dreamy-eyes-site.vercel.app" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><img src="assets/mockups/dreamy-eyes-1.png" alt="Dreamy Eyes homepage on mobile" loading="lazy"></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Dreamy Eyes</span></span><span class="browser-view"><iframe src="https://dreamy-eyes-site.vercel.app" title="Dreamy Eyes homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Live client site</p>
               <h3>Dreamy Eyes</h3>
-              <p class="slide-text">A lash studio in Port Harcourt. 7 new clients in its first 2 days.</p>
+              <p class="slide-text">Lash studio booking site. The owner got 7 new clients in the first 2 days.</p>
             </a>
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/ember-demo/" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/ember-demo/" title="Ember &amp; Olive homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Ember &amp; Olive</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/ember-demo/" title="Ember &amp; Olive homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Design demo</p>
               <h3>Ember &amp; Olive</h3>
               <p class="slide-text">Wood-fired Mediterranean restaurant: seasonal menu, bookings, wine list.</p>
@@ -104,7 +104,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/volt-demo/" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/volt-demo/" title="Ironyard homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Ironyard</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/volt-demo/" title="Ironyard homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Design demo</p>
               <h3>Ironyard</h3>
               <p class="slide-text">24/7 strength club: class timetable, coaching, free first week.</p>
@@ -116,14 +116,14 @@
         </div>
     </section>
 
-    <section class="section wrap">
-      <h2>Restaurant concepts</h2>
-      <p class="intro">Redesigns I made for real restaurants to show what their website could be. These are concepts, not commissioned work.</p>
+    <section class="section wrap spaced" id="studies">
+      <h2>Redesign studies</h2>
+      <p class="intro">Unsolicited redesigns of real restaurant websites, made to show what their site could be. Concepts, not commissioned work.</p>
         <div class="scroller" data-scroller>
-          <ul class="track" id="concept-track" aria-label="Restaurant concepts">
+          <ul class="track" id="concept-track" aria-label="Redesign studies">
           <li class="slide">
             <a class="slide-link" href="https://queen-of-sheba-neon.vercel.app" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><img src="assets/mockups/queen-of-sheba-2.webp" alt="Queen of Sheba homepage on mobile" loading="lazy"></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Queen of Sheba</span></span><span class="browser-view"><iframe src="https://queen-of-sheba-neon.vercel.app" title="Queen of Sheba homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Queen of Sheba</h3>
               <p class="slide-text">Ethiopian restaurant, Oklahoma City</p>
@@ -131,7 +131,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/buzzrocks" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/buzzrocks" title="Buzzrocks homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Buzzrocks</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/buzzrocks" title="Buzzrocks homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Buzzrocks</h3>
               <p class="slide-text">Caribbean takeaway, Hulme, Manchester</p>
@@ -139,7 +139,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/jennys-jerk" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jennys-jerk" title="Jenny's Jerk Chicken homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Jenny's Jerk Chicken</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/jennys-jerk" title="Jenny's Jerk Chicken homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Jenny's Jerk Chicken</h3>
               <p class="slide-text">Jerk chicken, Leeds and Bradford</p>
@@ -147,7 +147,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/jerk-junction" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jerk-junction" title="Jerk Junction homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Jerk Junction</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/jerk-junction" title="Jerk Junction homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Jerk Junction</h3>
               <p class="slide-text">Caribbean takeaway, Chorlton, Manchester</p>
@@ -155,7 +155,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/jerky-johns" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/jerky-johns" title="Jerky John's homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Jerky John's</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/jerky-johns" title="Jerky John's homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Jerky John's</h3>
               <p class="slide-text">Caribbean takeaway, Witton, Birmingham</p>
@@ -163,7 +163,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/just-jerk" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/just-jerk" title="Just Jerk homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Just Jerk</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/just-jerk" title="Just Jerk homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Just Jerk</h3>
               <p class="slide-text">Jerk food, Basildon</p>
@@ -171,7 +171,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/pull-up-bar-cafe" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/pull-up-bar-cafe" title="Pull Up Bar Cafe homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Pull Up Bar Cafe</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/pull-up-bar-cafe" title="Pull Up Bar Cafe homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Pull Up Bar Cafe</h3>
               <p class="slide-text">Cafe and bar, Ancoats, Manchester</p>
@@ -179,7 +179,7 @@
           </li>
           <li class="slide">
             <a class="slide-link" href="https://my-previews-six.vercel.app/rice-and-things" target="_blank" rel="noopener noreferrer">
-              <div class="slide-shot"><iframe src="https://my-previews-six.vercel.app/rice-and-things" title="Rice &amp; Things homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+              <span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Rice &amp; Things</span></span><span class="browser-view"><iframe src="https://my-previews-six.vercel.app/rice-and-things" title="Rice &amp; Things homepage preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span></span>
               <p class="slide-tag">Concept</p>
               <h3>Rice &amp; Things</h3>
               <p class="slide-text">Caribbean restaurant, Bristol</p>
