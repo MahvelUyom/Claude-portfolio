@@ -24,6 +24,22 @@
   }
   syncToggle();
 
+  // Mobile menu
+  var menuBtn = document.getElementById("menu-toggle");
+  var nav = document.getElementById("site-nav");
+  function setMenu(open) {
+    if (!menuBtn || !nav) return;
+    nav.classList.toggle("is-open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  if (menuBtn && nav) {
+    menuBtn.addEventListener("click", function () { setMenu(!nav.classList.contains("is-open")); });
+    Array.prototype.forEach.call(nav.querySelectorAll("a"), function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 720) setMenu(false); });
+  }
+
   // Scale each live desktop preview to fit its browser frame.
   function fitPreviews() {
     Array.prototype.forEach.call(document.querySelectorAll(".browser-view"), function (view) {

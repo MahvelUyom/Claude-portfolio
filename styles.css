@@ -36,7 +36,7 @@
 .theme-toggle .i-sun { display: none; }
 [data-theme="dark"] .theme-toggle .i-sun { display: block; }
 [data-theme="dark"] .theme-toggle .i-moon { display: none; }
-.nav { align-items: center; }
+.nav { align-items: center; margin-left: auto; margin-right: 24px; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -229,8 +229,6 @@ h2 { font-size: clamp(30px, 4vw, 42px); letter-spacing: -0.015em; margin-bottom:
 }
 
 @media (max-width: 640px) {
-  .nav { gap: 16px; font-size: 14px; }
-  .nav a[href="#build"] { display: none; }
   .steps { grid-template-columns: 1fr; gap: 28px; }
   .slide { flex-basis: 82vw; }
   .arrow { display: none; }
@@ -263,3 +261,25 @@ h2 { font-size: clamp(30px, 4vw, 42px); letter-spacing: -0.015em; margin-bottom:
 
 .entry-brand { display: inline-flex; align-items: center; gap: 10px; }
 .entry-brand img { width: 32px; height: 32px; border-radius: 8px; background: #fff; }
+
+/* Header actions and mobile menu */
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.theme-toggle { margin-left: 0; }
+.menu-toggle { display: none; width: 40px; height: 40px; border: 2px solid var(--ink); flex-direction: column; justify-content: center; align-items: center; gap: 4px; }
+.menu-toggle span { display: block; width: 18px; height: 2px; background: var(--ink); transition: transform .2s, opacity .2s; }
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 720px) {
+  .menu-toggle { display: flex; }
+  .nav {
+    position: absolute; top: 72px; left: 0; right: 0; margin: 0;
+    display: none; flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--paper); border-top: 1px solid var(--line); border-bottom: 2px solid var(--ink);
+    padding: 8px 24px 20px;
+  }
+  .nav.is-open { display: flex; }
+  .nav a { padding: 14px 0; border-bottom: 1px solid var(--line); font-family: var(--head); font-weight: 600; font-size: 22px; }
+  .nav a:last-child { border-bottom: 0; }
+}
